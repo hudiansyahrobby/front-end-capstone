@@ -1,5 +1,5 @@
-import React from 'react';
-import '../styles/Footer.css';
+import React from "react";
+import "../styles/Footer.css";
 
 const Footer = () => {
   return (
@@ -10,7 +10,7 @@ const Footer = () => {
           <address>
             <p>123 Main Street</p>
             <p>Chicago, IL 60601</p>
-            <p>Tel: (312) 555-0123</p>
+            <p>Tel: (312) 0000000</p>
             <p>Email: info@littlelemon.com</p>
           </address>
         </div>
@@ -22,14 +22,38 @@ const Footer = () => {
         <div className="footer-section">
           <h3>Follow Us</h3>
           <div className="social-links">
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page">Facebook</a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page">Instagram</a>
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Twitter page">Twitter</a>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit our Facebook page"
+            >
+              Facebook
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit our Instagram page"
+            >
+              Instagram
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit our Twitter page"
+            >
+              Twitter
+            </a>
           </div>
         </div>
       </div>
       <div className="footer-bottom">
-        <p>&copy; {new Date().getFullYear()} Little Lemon Restaurant. All rights reserved.</p>
+        <p>
+          &copy; {new Date().getFullYear()} Little Lemon Restaurant. All rights
+          reserved.
+        </p>
       </div>
     </footer>
   );

@@ -21,23 +21,27 @@ A modern, responsive React-based website for Little Lemon Restaurant featuring o
 ## Prerequisites
 
 Before you begin, ensure you have the following installed:
+
 - Node.js (v14 or higher)
 - npm (v6 or higher)
 
 ## Installation
 
 1. Clone the repository:
+
    ```bash
    git clone [repository-url]
    cd little-lemon-website
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    ```
 
 3. Start the development server:
+
    ```bash
    npm start
    ```
@@ -47,11 +51,13 @@ Before you begin, ensure you have the following installed:
 ## Running Tests
 
 To run the test suite:
+
 ```bash
 npm test
 ```
 
 To run tests with coverage:
+
 ```bash
 npm test -- --coverage
 ```

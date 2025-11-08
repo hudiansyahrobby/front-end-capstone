@@ -1,6 +1,6 @@
 /* Header.css */
 header {
-  background-color: #495E57;
+  background-color: #495e57;
   padding: 1rem 0;
 }
 
@@ -37,7 +37,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-  color: #F4CE14;
+  color: #f4ce14;
 }
 
 /* Responsive design */

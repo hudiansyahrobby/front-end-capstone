@@ -1,0 +1,93 @@
+/* BookingPage.css */
+.booking-page {
+  min-height: calc(100vh - 160px); /* Adjust based on header/footer height */
+}
+
+.booking-hero {
+  background-color: #495e57;
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.booking-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.booking-hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.booking-section {
+  padding: 3rem 1rem;
+}
+
+.booking-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.booking-info {
+  background-color: #f8f8f8;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.booking-info h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.booking-info p {
+  color: #666;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.contact-info {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #ddd;
+}
+
+.contact-info h3 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive design */
+@media (max-width: 968px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-info {
+    order: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-hero h1 {
+    font-size: 2rem;
+  }
+
+  .booking-section {
+    padding: 2rem 1rem;
+  }
+}
